@@ -32,6 +32,22 @@ btn = Button(root,
  )
 btn.pack()
 
+
+# Label
+label = Label(root,
+ 			text='Текст',
+ 			font=('Comic Sans MS', 20, 'bold'),
+ 			bg='lime',
+ 			fg='brown'
+ )
+label.pack()
+
+# Img
+# img = PhotoImage(file='url картинки')
+# l_logo = Label(root, image=img)
+# l_logo.pack()
+
+
 # Запускаем главный цикл приложения
 # Окно будет отображаться, пока пользователь его не закроет
 root.mainloop()
