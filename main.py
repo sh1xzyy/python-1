@@ -15,6 +15,23 @@ root.resizable(width=False, height=False)
 # root.config(bg='grey')
 root['bg'] = 'grey'
 
+
+def click():
+	print('Привет')
+
+
+# Кнопка
+btn = Button(root,
+ 			text='Кнопка',
+ 			command=click,
+ 			font=('Comic Sans MS', 20, 'bold'),
+ 			bg='lime',
+ 			activebackground='red',
+ 			activeforeground='white',
+ 			fg='brown'
+ )
+btn.pack()
+
 # Запускаем главный цикл приложения
 # Окно будет отображаться, пока пользователь его не закроет
 root.mainloop()
